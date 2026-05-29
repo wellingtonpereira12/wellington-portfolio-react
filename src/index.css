@@ -364,3 +364,183 @@ footer {
   opacity: 1;
   transform: translateY(0);
 }
+
+/* =====================
+   RESPONSIVIDADE MOBILE
+   ===================== */
+
+/* Tablet */
+@media (max-width: 768px) {
+  /* Navbar */
+  .nav-links {
+    gap: 16px;
+  }
+
+  .nav-links a {
+    font-size: 0.85rem;
+  }
+
+  /* Hero */
+  .hero-content h1 {
+    font-size: 2.8rem;
+  }
+
+  .gradient-text {
+    font-size: 1.1rem;
+  }
+
+  .hero-desc {
+    font-size: 1rem;
+  }
+
+  /* Sections */
+  .glass-section {
+    padding: 28px 20px;
+  }
+
+  .section-title {
+    font-size: 1.6rem;
+  }
+
+  /* Skills */
+  .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Timeline */
+  .timeline-item h4 {
+    font-size: 1.1rem;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  /* Navbar */
+  .nav-content {
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px 16px;
+  }
+
+  .navbar {
+    padding: 12px 0;
+  }
+
+  .nav-links {
+    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .nav-links a {
+    font-size: 0.8rem;
+  }
+
+  /* Main */
+  main {
+    padding: 130px 16px 40px;
+  }
+
+  /* Hero */
+  .hero {
+    height: auto;
+    padding: 40px 0 60px;
+  }
+
+  .hero-content h1 {
+    font-size: 2rem;
+    line-height: 1.2;
+  }
+
+  .gradient-text {
+    font-size: 0.95rem;
+    margin-bottom: 16px;
+  }
+
+  .hero-desc {
+    font-size: 0.95rem;
+    margin-bottom: 28px;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .btn {
+    width: 100%;
+    max-width: 260px;
+    text-align: center;
+    padding: 12px 20px;
+  }
+
+  /* Sections */
+  .glass-section {
+    padding: 22px 16px;
+    border-radius: 14px;
+    margin-bottom: 32px;
+  }
+
+  .glass-section p {
+    font-size: 0.95rem;
+  }
+
+  .section-title {
+    font-size: 1.4rem;
+    margin-bottom: 16px;
+  }
+
+  /* Skills */
+  .skills-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  .skill-card {
+    padding: 18px 12px;
+    border-radius: 14px;
+  }
+
+  .skill-icon {
+    font-size: 2rem;
+  }
+
+  .skill-card h4 {
+    font-size: 1rem;
+  }
+
+  .skill-card p {
+    font-size: 0.8rem;
+  }
+
+  /* Timeline */
+  .timeline {
+    padding-left: 22px;
+  }
+
+  .timeline-dot {
+    left: -28px;
+    width: 12px;
+    height: 12px;
+  }
+
+  .glass-card {
+    padding: 16px;
+    border-radius: 12px;
+  }
+
+  .timeline-item h4 {
+    font-size: 1rem;
+  }
+
+  .timeline-item h5 {
+    font-size: 0.9rem;
+  }
+
+  /* Contact */
+  .contact-item {
+    font-size: 0.95rem;
+    word-break: break-all;
+  }
+}

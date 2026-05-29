@@ -75,8 +75,8 @@ function App() {
             no backend quanto no frontend, entregando soluções completas.
           </p>
           <p>
-            Além da minha experiência corporativa, tenho grande paixão por projetos pessoais complexos,
-            como o ecossistema <strong>PokeElite</strong>, desenvolvendo o Launcher, Backend e interfaces.
+            Sou movido por desafios, buscando sempre inovar, aprimorar minhas habilidades e 
+            entregar resultados de alto impacto tecnológico, seja em projetos corporativos ou pessoais.
           </p>
         </section>
 
